@@ -19,7 +19,7 @@ This project provides a polished UI with blur-background overlay, animations, ic
 
 ## 🔗 Live Demo
 
-> 🌐 **Live Website:** []()
+> 🌐 **Live Website:** [https://dileep-kumawat.github.io/Custom-Context-Menu-using-html-css-and-js/](https://dileep-kumawat.github.io/Custom-Context-Menu-using-html-css-and-js/)
 
 ---
 
@@ -75,7 +75,7 @@ The HTML includes the main content and the hidden context menu.
 ### **1. Clone the Repository**
 
 ```bash
-git clone 
+git clone https://github.com/Dileep-kumawat/Custom-Context-Menu-using-html-css-and-js.git
 ```
 
 ### **2. Open the Project**
